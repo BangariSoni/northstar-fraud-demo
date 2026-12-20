@@ -1,0 +1,21 @@
+{
+  "model_name": "random_forest",
+  "model_version": "northstar-paysim-2e24ee0665d3",
+  "trained_at": "2026-10-31T11:43:21.059894+00:00",
+  "threshold": 0.29909409373298,
+  "dataset_kind": "paysim",
+  "pipeline_sha256": "de8ae8fc02cbf4574a094b5a3e84529c2bb50ef4a0d052a7fb6218e5748bb0e7",
+  "raw_predictors": [
+    "step",
+    "type",
+    "amount"
+  ],
+  "seed": 42,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0+cpu",
+    "skops": "0.16.0"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "case_id": "SYN-PAYSIM-6053945",
+    "transaction": {
+      "step": 495,
+      "type": "PAYMENT",
+      "amount": 3533.08
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-5249499",
+    "transaction": {
+      "step": 371,
+      "type": "PAYMENT",
+      "amount": 8780.96
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-3183130",
+    "transaction": {
+      "step": 239,
+      "type": "PAYMENT",
+      "amount": 11272.68
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-4010337",
+    "transaction": {
+      "step": 298,
+      "type": "PAYMENT",
+      "amount": 72051.27
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-476488",
+    "transaction": {
+      "step": 19,
+      "type": "CASH_IN",
+      "amount": 11642.72
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-498554",
+    "transaction": {
+      "step": 20,
+      "type": "CASH_OUT",
+      "amount": 218720.66
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-817648",
+    "transaction": {
+      "step": 40,
+      "type": "CASH_OUT",
+      "amount": 367311.35
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-1913599",
+    "transaction": {
+      "step": 166,
+      "type": "CASH_OUT",
+      "amount": 206383.19
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-1030588",
+    "transaction": {
+      "step": 74,
+      "type": "CASH_OUT",
+      "amount": 4582074.51
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-6259955",
+    "transaction": {
+      "step": 605,
+      "type": "CASH_OUT",
+      "amount": 2011285.35
+    }
+  }
+]

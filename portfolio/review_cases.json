@@ -1,0 +1,1975 @@
+[
+  {
+    "case_id": "SYN-PAYSIM-1030588",
+    "transaction": {
+      "step": 74,
+      "type": "CASH_OUT",
+      "amount": 4582074.51
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-1030588-TX",
+        "text": "Synthetic transaction type CASH_OUT with amount 4582074.51 at simulation step 74."
+      },
+      {
+        "source_id": "SYN-PAYSIM-1030588-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "draft": {
+      "case_id": "SYN-PAYSIM-1030588",
+      "risk_level": "high",
+      "model_score": 0.9839652455489791,
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "evidence": [
+        {
+          "source_id": "SYN-PAYSIM-1030588-TX",
+          "text": "Synthetic transaction type CASH_OUT with amount 4582074.51 at simulation step 74."
+        },
+        {
+          "source_id": "SYN-PAYSIM-1030588-LIMIT",
+          "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+        }
+      ],
+      "summary": "This synthetic transaction has a high risk level. The model score is available for review. The reviewer should check the transaction details and the evidence cited for this simulation.",
+      "uncertainties": [
+        "Synthetic data may not generalize to real financial activity.",
+        "A model score is not proof of wrongdoing or a calibrated probability.",
+        "A human reviewer must verify the evidence and its interpretation."
+      ],
+      "recommended_review_steps": [
+        "Check the model threshold and uncertainty notes.",
+        "Review the verified transaction fields and cited evidence."
+      ],
+      "source_ids": [
+        "SYN-PAYSIM-1030588-TX",
+        "SYN-PAYSIM-1030588-LIMIT"
+      ],
+      "validation_status": "passed"
+    },
+    "score": {
+      "model_score": 0.9839652455489791,
+      "risk_level": "high",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T12:52:30.590614+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.606185+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.614332+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.621583+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.717626+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.726222+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.732393+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.742765+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.750565+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.758565+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:30.764078+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:32.981954+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:33.001238+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:33.009299+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:33.021380+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:33.028288+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:33.035555+00:00",
+        "action": "state_transition",
+        "state": "VALIDATED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:52:33.044409+00:00",
+        "action": "state_transition",
+        "state": "HUMAN_REVIEW",
+        "actor": "orchestrator"
+      }
+    ]
+  },
+  {
+    "case_id": "SYN-PAYSIM-6053945",
+    "transaction": {
+      "step": 495,
+      "type": "PAYMENT",
+      "amount": 3533.08
+    },
+    "events": [
+      {
+        "timestamp": "2026-12-20T12:50:26.256132+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.130961+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.141770+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.150083+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.187086+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.196432+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.204035+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.218513+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.227521+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.235369+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.245693+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.011433+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.026921+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.038291+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.059907+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.074979+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.093884+00:00",
+        "action": "state_transition",
+        "state": "VALIDATION_REJECTED",
+        "actor": "orchestrator"
+      }
+    ],
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-6053945-TX",
+        "text": "Synthetic transaction type PAYMENT with amount 3533.08 at simulation step 495."
+      },
+      {
+        "source_id": "SYN-PAYSIM-6053945-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.0,
+      "risk_level": "low",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "reasons": [
+      "Unsupported summary wording or factual claim."
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v2"
+  },
+  {
+    "case_id": "SYN-PAYSIM-1913599",
+    "transaction": {
+      "step": 166,
+      "type": "CASH_OUT",
+      "amount": 206383.19
+    },
+    "events": [
+      {
+        "timestamp": "2026-12-20T12:50:26.311577+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.115829+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.132373+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.149435+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.212497+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.230108+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.247035+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.269893+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.286261+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.302904+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:31.317961+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:33.110992+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:33.119949+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:33.126211+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:33.134206+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:33.144420+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:33.151593+00:00",
+        "action": "state_transition",
+        "state": "VALIDATION_REJECTED",
+        "actor": "orchestrator"
+      }
+    ],
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-1913599-TX",
+        "text": "Synthetic transaction type CASH_OUT with amount 206383.19 at simulation step 166."
+      },
+      {
+        "source_id": "SYN-PAYSIM-1913599-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.2636140938356144,
+      "risk_level": "medium",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "reasons": [
+      "Unsupported summary wording or factual claim."
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v2"
+  },
+  {
+    "case_id": "SYN-PAYSIM-1030588",
+    "transaction": {
+      "step": 74,
+      "type": "CASH_OUT",
+      "amount": 4582074.51
+    },
+    "events": [
+      {
+        "timestamp": "2026-12-20T12:50:26.320052+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.337457+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.345865+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.353127+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.522063+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.532759+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.539954+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.553169+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.562189+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.570594+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:26.577333+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.066318+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.078479+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.085567+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.098875+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.107645+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T12:50:29.120179+00:00",
+        "action": "state_transition",
+        "state": "VALIDATION_REJECTED",
+        "actor": "orchestrator"
+      }
+    ],
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-1030588-TX",
+        "text": "Synthetic transaction type CASH_OUT with amount 4582074.51 at simulation step 74."
+      },
+      {
+        "source_id": "SYN-PAYSIM-1030588-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.9839652455489791,
+      "risk_level": "high",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "reasons": [
+      "Unsupported summary wording or factual claim."
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v2"
+  },
+  {
+    "case_id": "SYN-PAYSIM-1913599",
+    "transaction": {
+      "step": 166,
+      "type": "CASH_OUT",
+      "amount": 206383.19
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-1913599-TX",
+        "text": "Synthetic transaction type CASH_OUT with amount 206383.19 at simulation step 166."
+      },
+      {
+        "source_id": "SYN-PAYSIM-1913599-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.2636140938356144,
+      "risk_level": "medium",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.926386+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.545775+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.553874+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.561507+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.590446+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.597709+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.604702+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.614756+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.622923+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.630420+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:09.637183+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:13.356904+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:13.367280+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:13.377072+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:13.389865+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:13.400479+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:13.411422+00:00",
+        "action": "state_transition",
+        "state": "VALIDATED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:13.417011+00:00",
+        "action": "state_transition",
+        "state": "HUMAN_REVIEW",
+        "actor": "orchestrator"
+      }
+    ],
+    "draft": {
+      "case_id": "SYN-PAYSIM-1913599",
+      "risk_level": "medium",
+      "model_score": 0.2636140938356144,
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "evidence": [
+        {
+          "source_id": "SYN-PAYSIM-1913599-TX",
+          "text": "Synthetic transaction type CASH_OUT with amount 206383.19 at simulation step 166."
+        },
+        {
+          "source_id": "SYN-PAYSIM-1913599-LIMIT",
+          "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+        }
+      ],
+      "summary": "This is a medium risk review. The model score is available. Please check the transaction details and the available evidence. A reviewer should assess the synthetic information before the review.",
+      "uncertainties": [
+        "Synthetic data may not generalize to real financial activity.",
+        "A model score is not proof of wrongdoing or a calibrated probability.",
+        "A human reviewer must verify the evidence and its interpretation."
+      ],
+      "recommended_review_steps": [
+        "Check the model threshold and uncertainty notes.",
+        "Record a human review outcome and rationale.",
+        "Request additional synthetic case information if evidence is insufficient.",
+        "Review the verified transaction fields and cited evidence."
+      ],
+      "source_ids": [
+        "SYN-PAYSIM-1913599-TX",
+        "SYN-PAYSIM-1913599-LIMIT"
+      ],
+      "validation_status": "passed"
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-476488",
+    "transaction": {
+      "step": 19,
+      "type": "CASH_IN",
+      "amount": 11642.72
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-476488-TX",
+        "text": "Synthetic transaction type CASH_IN with amount 11642.72 at simulation step 19."
+      },
+      {
+        "source_id": "SYN-PAYSIM-476488-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.01053611101262389,
+      "risk_level": "low",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.900320+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.497171+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.504436+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.512439+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.538062+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.546865+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.552417+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.562194+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.568540+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.575869+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:45.585233+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:47.497629+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:47.507462+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:47.516507+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:47.524772+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:47.533143+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:47.539860+00:00",
+        "action": "state_transition",
+        "state": "VALIDATED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:47.548208+00:00",
+        "action": "state_transition",
+        "state": "HUMAN_REVIEW",
+        "actor": "orchestrator"
+      }
+    ],
+    "draft": {
+      "case_id": "SYN-PAYSIM-476488",
+      "risk_level": "low",
+      "model_score": 0.01053611101262389,
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "evidence": [
+        {
+          "source_id": "SYN-PAYSIM-476488-TX",
+          "text": "Synthetic transaction type CASH_IN with amount 11642.72 at simulation step 19."
+        },
+        {
+          "source_id": "SYN-PAYSIM-476488-LIMIT",
+          "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+        }
+      ],
+      "summary": "This synthetic transaction has a low risk level and requires a human review. The reviewer should check the transaction fields against the cited evidence and consider the information available for this model score.",
+      "uncertainties": [
+        "Synthetic data may not generalize to real financial activity.",
+        "A model score is not proof of wrongdoing or a calibrated probability.",
+        "A human reviewer must verify the evidence and its interpretation."
+      ],
+      "recommended_review_steps": [
+        "Check the model threshold and uncertainty notes.",
+        "Review the verified transaction fields and cited evidence."
+      ],
+      "source_ids": [
+        "SYN-PAYSIM-476488-TX",
+        "SYN-PAYSIM-476488-LIMIT"
+      ],
+      "validation_status": "passed"
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-6053945",
+    "transaction": {
+      "step": 495,
+      "type": "PAYMENT",
+      "amount": 3533.08
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-6053945-TX",
+        "text": "Synthetic transaction type PAYMENT with amount 3533.08 at simulation step 495."
+      },
+      {
+        "source_id": "SYN-PAYSIM-6053945-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.0,
+      "risk_level": "low",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.865639+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:51.961939+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:51.970591+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:51.977947+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:52.111784+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:52.119187+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:52.126486+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:52.134564+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:52.141722+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:52.147739+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:52.154786+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:54.461774+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:54.472728+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:54.482071+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:54.493498+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:54.502130+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:26:54.511134+00:00",
+        "action": "state_transition",
+        "state": "VALIDATION_REJECTED",
+        "actor": "orchestrator"
+      }
+    ],
+    "reasons": [
+      "Unsupported summary wording or factual claim."
+    ]
+  },
+  {
+    "case_id": "SYN-PAYSIM-6259955",
+    "transaction": {
+      "step": 605,
+      "type": "CASH_OUT",
+      "amount": 2011285.35
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-6259955-TX",
+        "text": "Synthetic transaction type CASH_OUT with amount 2011285.35 at simulation step 605."
+      },
+      {
+        "source_id": "SYN-PAYSIM-6259955-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.9932140604932718,
+      "risk_level": "high",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.950472+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.448689+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.456021+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.464364+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.495845+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.502834+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.512599+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.522714+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.530227+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.538087+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:28.546319+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:30.404597+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:30.424958+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:30.431475+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:30.441737+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:30.448823+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:30.458225+00:00",
+        "action": "state_transition",
+        "state": "VALIDATED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:27:30.465566+00:00",
+        "action": "state_transition",
+        "state": "HUMAN_REVIEW",
+        "actor": "orchestrator"
+      }
+    ],
+    "draft": {
+      "case_id": "SYN-PAYSIM-6259955",
+      "risk_level": "high",
+      "model_score": 0.9932140604932718,
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "evidence": [
+        {
+          "source_id": "SYN-PAYSIM-6259955-TX",
+          "text": "Synthetic transaction type CASH_OUT with amount 2011285.35 at simulation step 605."
+        },
+        {
+          "source_id": "SYN-PAYSIM-6259955-LIMIT",
+          "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+        }
+      ],
+      "summary": "This synthetic transaction has a high risk level. The model score is available for review. Please check the transaction type and the amount in the simulation records. The reviewer should consider the evidence.",
+      "uncertainties": [
+        "Synthetic data may not generalize to real financial activity.",
+        "A model score is not proof of wrongdoing or a calibrated probability.",
+        "A human reviewer must verify the evidence and its interpretation."
+      ],
+      "recommended_review_steps": [
+        "Check the model threshold and uncertainty notes.",
+        "Record a human review outcome and rationale.",
+        "Request additional synthetic case information if evidence is insufficient.",
+        "Review the verified transaction fields and cited evidence."
+      ],
+      "source_ids": [
+        "SYN-PAYSIM-6259955-TX",
+        "SYN-PAYSIM-6259955-LIMIT"
+      ],
+      "validation_status": "passed"
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-3183130",
+    "transaction": {
+      "step": 239,
+      "type": "PAYMENT",
+      "amount": 11272.68
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-3183130-TX",
+        "text": "Synthetic transaction type PAYMENT with amount 11272.68 at simulation step 239."
+      },
+      {
+        "source_id": "SYN-PAYSIM-3183130-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.0023306487751444294,
+      "risk_level": "low",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.887424+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.223618+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.230335+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.238415+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.263848+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.271347+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.277450+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.286552+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.293240+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.300196+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:55.307113+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:58.439097+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:58.454761+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:58.465498+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:58.477256+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:58.485792+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:58.494941+00:00",
+        "action": "state_transition",
+        "state": "VALIDATED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:58.501895+00:00",
+        "action": "state_transition",
+        "state": "HUMAN_REVIEW",
+        "actor": "orchestrator"
+      }
+    ],
+    "draft": {
+      "case_id": "SYN-PAYSIM-3183130",
+      "risk_level": "low",
+      "model_score": 0.0023306487751444294,
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "evidence": [
+        {
+          "source_id": "SYN-PAYSIM-3183130-TX",
+          "text": "Synthetic transaction type PAYMENT with amount 11272.68 at simulation step 239."
+        },
+        {
+          "source_id": "SYN-PAYSIM-3183130-LIMIT",
+          "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+        }
+      ],
+      "summary": "This is a low risk band. The model score is low. Please review the transaction details and check the available evidence against the model threshold.",
+      "uncertainties": [
+        "Synthetic data may not generalize to real financial activity.",
+        "A model score is not proof of wrongdoing or a calibrated probability.",
+        "A human reviewer must verify the evidence and its interpretation."
+      ],
+      "recommended_review_steps": [
+        "Check the model threshold and uncertainty notes.",
+        "Record a human review outcome and rationale.",
+        "Request additional synthetic case information if evidence is insufficient.",
+        "Review the verified transaction fields and cited evidence."
+      ],
+      "source_ids": [
+        "SYN-PAYSIM-3183130-TX",
+        "SYN-PAYSIM-3183130-LIMIT"
+      ],
+      "validation_status": "passed"
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-4010337",
+    "transaction": {
+      "step": 298,
+      "type": "PAYMENT",
+      "amount": 72051.27
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-4010337-TX",
+        "text": "Synthetic transaction type PAYMENT with amount 72051.27 at simulation step 298."
+      },
+      {
+        "source_id": "SYN-PAYSIM-4010337-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.006692036918988342,
+      "risk_level": "low",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.894563+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.533814+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.541819+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.548474+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.574941+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.581939+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.588441+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.596509+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.604662+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.612748+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:13.618781+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:16.130452+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:16.149612+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:16.157586+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:16.167402+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:16.176392+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:29:16.184403+00:00",
+        "action": "state_transition",
+        "state": "VALIDATION_REJECTED",
+        "actor": "orchestrator"
+      }
+    ],
+    "reasons": [
+      "Unsupported summary wording or factual claim."
+    ]
+  },
+  {
+    "case_id": "SYN-PAYSIM-498554",
+    "transaction": {
+      "step": 20,
+      "type": "CASH_OUT",
+      "amount": 218720.66
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-498554-TX",
+        "text": "Synthetic transaction type CASH_OUT with amount 218720.66 at simulation step 20."
+      },
+      {
+        "source_id": "SYN-PAYSIM-498554-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.15038304132436092,
+      "risk_level": "low",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.909736+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.586608+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.598961+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.624230+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.686895+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.700986+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.712475+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.730535+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.749755+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.766765+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:02.781821+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:05.977007+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:05.992158+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:06.006314+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:06.027860+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:06.041925+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:06.054065+00:00",
+        "action": "state_transition",
+        "state": "VALIDATION_REJECTED",
+        "actor": "orchestrator"
+      }
+    ],
+    "reasons": [
+      "Unsupported summary wording or factual claim."
+    ]
+  },
+  {
+    "case_id": "SYN-PAYSIM-5249499",
+    "transaction": {
+      "step": 371,
+      "type": "PAYMENT",
+      "amount": 8780.96
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-5249499-TX",
+        "text": "Synthetic transaction type PAYMENT with amount 8780.96 at simulation step 371."
+      },
+      {
+        "source_id": "SYN-PAYSIM-5249499-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.00030210539052574813,
+      "risk_level": "low",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.880245+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.123344+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.134344+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.145156+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.195236+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.208233+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.216814+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.235307+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.245306+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.259836+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:21.269842+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:23.007413+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:23.017259+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:23.024329+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:23.034717+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:23.043231+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:23.052738+00:00",
+        "action": "state_transition",
+        "state": "VALIDATED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:23.062058+00:00",
+        "action": "state_transition",
+        "state": "HUMAN_REVIEW",
+        "actor": "orchestrator"
+      }
+    ],
+    "draft": {
+      "case_id": "SYN-PAYSIM-5249499",
+      "risk_level": "low",
+      "model_score": 0.00030210539052574813,
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "evidence": [
+        {
+          "source_id": "SYN-PAYSIM-5249499-TX",
+          "text": "Synthetic transaction type PAYMENT with amount 8780.96 at simulation step 371."
+        }
+      ],
+      "summary": "This is a low risk band. The model score is low. A reviewer should examine the transaction details and check the evidence for this simulation. Please review the supporting information.",
+      "uncertainties": [
+        "Synthetic data may not generalize to real financial activity.",
+        "A model score is not proof of wrongdoing or a calibrated probability.",
+        "A human reviewer must verify the evidence and its interpretation."
+      ],
+      "recommended_review_steps": [
+        "Check the model threshold and uncertainty notes.",
+        "Review the verified transaction fields and cited evidence."
+      ],
+      "source_ids": [
+        "SYN-PAYSIM-5249499-TX"
+      ],
+      "validation_status": "passed"
+    }
+  },
+  {
+    "case_id": "SYN-PAYSIM-817648",
+    "transaction": {
+      "step": 40,
+      "type": "CASH_OUT",
+      "amount": 367311.35
+    },
+    "evidence": [
+      {
+        "source_id": "SYN-PAYSIM-817648-TX",
+        "text": "Synthetic transaction type CASH_OUT with amount 367311.35 at simulation step 40."
+      },
+      {
+        "source_id": "SYN-PAYSIM-817648-LIMIT",
+        "text": "No customer identity, device history or real-world investigation outcome is available in this synthetic record."
+      }
+    ],
+    "score": {
+      "model_score": 0.1952065564676377,
+      "risk_level": "low",
+      "threshold": 0.29909409373298,
+      "model_name": "random_forest",
+      "model_version": "northstar-paysim-2e24ee0665d3",
+      "trained_at": "2026-10-31T11:43:21.059894+00:00",
+      "dataset_kind": "paysim"
+    },
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "northstar-investigation-v3",
+    "events": [
+      {
+        "timestamp": "2026-12-20T13:26:51.915748+00:00",
+        "action": "case_received",
+        "state": "RECEIVED",
+        "actor": "intake"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.107143+00:00",
+        "action": "workflow_claimed",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.115203+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.125675+00:00",
+        "action": "tool_started",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.159379+00:00",
+        "action": "tool_succeeded",
+        "state": "RECEIVED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.168241+00:00",
+        "action": "state_transition",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.176368+00:00",
+        "action": "tool_started",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.186867+00:00",
+        "action": "tool_succeeded",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.194882+00:00",
+        "action": "context_prepared",
+        "state": "SCORED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.201884+00:00",
+        "action": "state_transition",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:38.206883+00:00",
+        "action": "tool_started",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:40.149730+00:00",
+        "action": "tool_succeeded",
+        "state": "EVIDENCE_READY",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:40.158290+00:00",
+        "action": "state_transition",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:40.164488+00:00",
+        "action": "tool_started",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:40.176041+00:00",
+        "action": "tool_succeeded",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:40.184940+00:00",
+        "action": "validation_result",
+        "state": "DRAFTED",
+        "actor": "orchestrator"
+      },
+      {
+        "timestamp": "2026-12-20T13:28:40.192424+00:00",
+        "action": "state_transition",
+        "state": "VALIDATION_REJECTED",
+        "actor": "orchestrator"
+      }
+    ],
+    "reasons": [
+      "Unsupported summary wording or factual claim."
+    ]
+  }
+]
