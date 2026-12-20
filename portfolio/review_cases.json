@@ -20,7 +20,7 @@
       "case_id": "SYN-PAYSIM-1030588",
       "risk_level": "high",
       "model_score": 0.9839652455489791,
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "evidence": [
         {
           "source_id": "SYN-PAYSIM-1030588-TX",
@@ -52,12 +52,12 @@
       "risk_level": "high",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T12:52:30.590614+00:00",
@@ -295,7 +295,7 @@
       "risk_level": "low",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
@@ -303,7 +303,7 @@
       "Unsupported summary wording or factual claim."
     ],
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v2"
+    "prompt": "fraudlens-investigation-v2"
   },
   {
     "case_id": "SYN-PAYSIM-1913599",
@@ -431,7 +431,7 @@
       "risk_level": "medium",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
@@ -439,7 +439,7 @@
       "Unsupported summary wording or factual claim."
     ],
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v2"
+    "prompt": "fraudlens-investigation-v2"
   },
   {
     "case_id": "SYN-PAYSIM-1030588",
@@ -567,7 +567,7 @@
       "risk_level": "high",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
@@ -575,7 +575,7 @@
       "Unsupported summary wording or factual claim."
     ],
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v2"
+    "prompt": "fraudlens-investigation-v2"
   },
   {
     "case_id": "SYN-PAYSIM-1913599",
@@ -599,12 +599,12 @@
       "risk_level": "medium",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.926386+00:00",
@@ -719,7 +719,7 @@
       "case_id": "SYN-PAYSIM-1913599",
       "risk_level": "medium",
       "model_score": 0.2636140938356144,
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "evidence": [
         {
           "source_id": "SYN-PAYSIM-1913599-TX",
@@ -771,12 +771,12 @@
       "risk_level": "low",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.900320+00:00",
@@ -891,7 +891,7 @@
       "case_id": "SYN-PAYSIM-476488",
       "risk_level": "low",
       "model_score": 0.01053611101262389,
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "evidence": [
         {
           "source_id": "SYN-PAYSIM-476488-TX",
@@ -941,12 +941,12 @@
       "risk_level": "low",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.865639+00:00",
@@ -1077,12 +1077,12 @@
       "risk_level": "high",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.950472+00:00",
@@ -1197,7 +1197,7 @@
       "case_id": "SYN-PAYSIM-6259955",
       "risk_level": "high",
       "model_score": 0.9932140604932718,
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "evidence": [
         {
           "source_id": "SYN-PAYSIM-6259955-TX",
@@ -1249,12 +1249,12 @@
       "risk_level": "low",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.887424+00:00",
@@ -1369,7 +1369,7 @@
       "case_id": "SYN-PAYSIM-3183130",
       "risk_level": "low",
       "model_score": 0.0023306487751444294,
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "evidence": [
         {
           "source_id": "SYN-PAYSIM-3183130-TX",
@@ -1421,12 +1421,12 @@
       "risk_level": "low",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.894563+00:00",
@@ -1557,12 +1557,12 @@
       "risk_level": "low",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.909736+00:00",
@@ -1693,12 +1693,12 @@
       "risk_level": "low",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.880245+00:00",
@@ -1813,7 +1813,7 @@
       "case_id": "SYN-PAYSIM-5249499",
       "risk_level": "low",
       "model_score": 0.00030210539052574813,
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "evidence": [
         {
           "source_id": "SYN-PAYSIM-5249499-TX",
@@ -1858,12 +1858,12 @@
       "risk_level": "low",
       "threshold": 0.29909409373298,
       "model_name": "random_forest",
-      "model_version": "northstar-paysim-2e24ee0665d3",
+      "model_version": "fraudlens-paysim-2e24ee0665d3",
       "trained_at": "2026-10-31T11:43:21.059894+00:00",
       "dataset_kind": "paysim"
     },
     "model": "gemini-3.1-flash-lite",
-    "prompt": "northstar-investigation-v3",
+    "prompt": "fraudlens-investigation-v3",
     "events": [
       {
         "timestamp": "2026-12-20T13:26:51.915748+00:00",

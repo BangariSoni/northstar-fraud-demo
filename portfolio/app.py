@@ -13,7 +13,7 @@ from portfolio.demo import DATA, MAX_AMOUNT, PRESETS, TYPES, Demo
 from portfolio.review import review_panel
 
 st.set_page_config(
-    page_title="Northstar · Transaction risk assessment",
+    page_title="FraudLens AI · Transaction risk assessment",
     page_icon="✦",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -204,7 +204,7 @@ def performance(demo):
 
 
 st.html("""<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center;border-bottom:1px solid #9eafac66;padding-bottom:16px">
-<b style="font-size:19px;letter-spacing:2px">✦ NORTHSTAR</b>
+<b style="font-size:19px;letter-spacing:0.4px">✦ FraudLens AI</b>
 <span style="font:600 12px monospace;background:#d8f4eb;color:#125749;padding:7px 12px;border-radius:30px">LIVE ML · SYNTHETIC DATA</span></div>""")
 st.title("Transaction risk assessment")
 st.write(

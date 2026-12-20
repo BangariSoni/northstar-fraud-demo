@@ -1,1 +1,1 @@
-"""Public Northstar live demonstration."""
+"""Public FraudLens AI live demonstration."""

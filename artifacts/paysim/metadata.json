@@ -1,6 +1,6 @@
 {
   "model_name": "random_forest",
-  "model_version": "northstar-paysim-2e24ee0665d3",
+  "model_version": "fraudlens-paysim-2e24ee0665d3",
   "trained_at": "2026-10-31T11:43:21.059894+00:00",
   "threshold": 0.29909409373298,
   "dataset_kind": "paysim",

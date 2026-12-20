@@ -17,6 +17,14 @@ OPTIONS = {
 }
 
 
+def public_id(value):
+    """Keep the version suffix shared with the original training and capture records."""
+    prefix, sep, version = value.partition("-")
+    if sep and version.startswith(("paysim-", "investigation-")):
+        return "fraudlens-" + version
+    return value
+
+
 def verify_record(demo, case):
     """Tie the saved draft to the original case, evidence and freshly calculated score."""
     original = next(
@@ -94,9 +102,9 @@ def audit_export(case, decision):
     return {
         "case_id": case["case_id"],
         "scope": "recorded investigation + temporary session review",
-        "model_version": case["score"]["model_version"],
+        "model_version": public_id(case["score"]["model_version"]),
         "provider_model": case["model"],
-        "prompt": case["prompt"],
+        "prompt": public_id(case["prompt"]),
         "rejection_reasons": case.get("reasons", []),
         "events": events,
     }
@@ -171,7 +179,7 @@ def review_panel(demo):
                 st.session_state["attempt-" + selected["case_id"]] = len(runs) - 1
             attempt = st.selectbox(
                 "Draft attempt", list(reversed(range(len(runs)))),
-                format_func=lambda i: runs[i]["prompt"] + (" · latest" if i == len(runs)-1 else " · earlier"),
+                format_func=lambda i: public_id(runs[i]["prompt"]) + (" · latest" if i == len(runs)-1 else " · earlier"),
                 key="attempt-" + selected["case_id"],
             )
             case = runs[attempt]
@@ -197,7 +205,7 @@ def review_panel(demo):
             f"{tx['type']} · {tx['amount']:,.2f} simulated units · Hour {tx['step']}"
         )
         st.caption(
-            f"{score['model_name']} · {score['model_version']} · Trained {score['trained_at'][:10]}"
+            f"{score['model_name']} · {public_id(score['model_version'])} · Trained {score['trained_at'][:10]}"
         )
     with b:
         st.markdown("**Review priority**")
