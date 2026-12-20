@@ -21,7 +21,8 @@ st.set_page_config(
 
 
 @st.cache_resource
-def load_model():
+def load_model(release_manifest: bytes):
+    """Refresh cached model metadata when a new release changes the artifact pins."""
     return Demo()
 
 
@@ -211,7 +212,7 @@ st.write(
     "Educational prototype · Synthetic payments only. A risk score or AI draft is not proof of wrongdoing. No financial actions are available."
 )
 try:
-    model = load_model()
+    model = load_model((Path(__file__).resolve().parents[1] / "release/manifest.json").read_bytes())
 except (OSError, ValueError, KeyError, ImportError):
     st.error("The verified model could not be loaded. Scoring is unavailable.")
     st.stop()
